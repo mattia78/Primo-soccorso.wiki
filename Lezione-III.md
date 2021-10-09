@@ -29,4 +29,32 @@ A parità di ustione la precedenza ce l'ha chi ha ustioni su testa, collo e geni
 solitamente causate da agenti chimici aggressivi  
 COSA FARE: proteggere sempre le proprie mani. Tagliare ed allontanare i vestiti ma non staccarli. Lavare con un forte getto d'acqua. Il lavaggio va proseguito per almeno 10 minuti
 
-CONGELAMENTI
+### CONGELAMENTI
+Fattori favorenti sono il freddo umido, immobilità prolungata, posizione eretta, digiuno, scarpe e abiti stretti, fatica, ubriachezza.
+SEGNI E SINTOMI: 
+* estremità pallide bluastre
+* intorpidimento e formicolio
+* rigidità
+* dolore iniziale, poi insensibilità
+* flittene
+* necrosi  
+PRIMO SOCCORSO: 118 -portare l'infortunato a riposo -allentare indumenti e scarpe -sostituire indumenti bagnati -riscaldare le parti interessate -riscaldare il corpo -massaggiare i distretti interessati (non sulle lesioni) -bevande calde (no alcolici)
+
+***
+
+# Morsi di animali  
+-iniezione di veleno -trasmissione di malattie (es. tetano, rabbia) -(laceramento di tessuti)
+## Api e vespe  
+SEGNI E SINTOMI: 
+* rilievo cutaneo e colorito rosso  
+* dolore pungente e prurito
+* tumefazione dura più o meno vasta
+In caso di reazione allergica: gonfiore in tutto il corpo, soprattutto il viso. Debolezza, nausea, vertigini, difficoltà respiratorie. shock anafilattico, edema della glottide.  
+COSA FARE: 
+* tranquillizzare l'infortunato
+* lavare e disinfettare
+* rimuovere il pungiglione senza schiacciare il pacco velenifero
+* impacchi di ghiaccio  
+## Zanzare
+##Zecche  
+Nell'uomo si incuneano sotto la cute. Trasmette encefalite, malattia di Lyme, Tbe (mucca pazza), Ricketsiosi o febbre bottonosa
