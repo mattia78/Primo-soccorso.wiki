@@ -17,7 +17,7 @@ A parità di ustione la precedenza ce l'ha chi ha ustioni su testa, collo e geni
 * coprire con garza
 * se si rompono trattale come ferite
 * accompagnare in Ps se estese/numerose  
-**Ustioni Gravi**:
+### Ustioni Gravi:
 * allertare 118
 * raffreddare con acqua fresca (primi 15-20 minuti)
 * non rimuovere abiti
@@ -25,6 +25,6 @@ A parità di ustione la precedenza ce l'ha chi ha ustioni su testa, collo e geni
 * no bevande
 * posizione antishock
 * tenere sotto controllo le funzioni vitali
-Ustioni di IV° grado:  
+### Ustioni di IV° grado:  
 solitamente causate da agenti chimici aggressivi
 COSA FARE: 
