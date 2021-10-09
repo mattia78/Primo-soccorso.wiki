@@ -26,5 +26,7 @@ A parità di ustione la precedenza ce l'ha chi ha ustioni su testa, collo e geni
 * posizione antishock
 * tenere sotto controllo le funzioni vitali
 ### Ustioni di IV° grado:  
-solitamente causate da agenti chimici aggressivi
-COSA FARE: 
+solitamente causate da agenti chimici aggressivi  
+COSA FARE: proteggere sempre le proprie mani. Tagliare ed allontanare i vestiti ma non staccarli. Lavare con un forte getto d'acqua. Il lavaggio va proseguito per almeno 10 minuti
+
+CONGELAMENTI
