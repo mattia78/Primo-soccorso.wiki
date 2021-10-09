@@ -56,5 +56,8 @@ COSA FARE:
 * rimuovere il pungiglione senza schiacciare il pacco velenifero
 * impacchi di ghiaccio  
 ## Zanzare
-##Zecche  
-Nell'uomo si incuneano sotto la cute. Trasmette encefalite, malattia di Lyme, Tbe (mucca pazza), Ricketsiosi o febbre bottonosa
+## Zecche  
+Nell'uomo si incuneano sotto la cute. Trasmettono encefalite, malattia di Lyme, Tbe (mucca pazza), Ricketsiosi o febbre bottonosa  
+## Vipere e serpenti  
+Segni di denti veleniferi 
+![morsi](https://www.meteoweb.eu/wp-content/uploads/2016/07/MORSO-VIPERA-3-300x194.jpg)
