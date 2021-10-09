@@ -133,6 +133,8 @@ Segni e sintomi:
 * ha sete
 
 Primo soccorso:
-* Aterra cn arti sollevati (posizione antishock)
-* favorire la respirazine
+* A terra con arti sollevati (posizione antishock)
+* favorire la respirazione
 * coprire l'infortunato
+
+## Lo shock ##
