@@ -138,3 +138,6 @@ Primo soccorso:
 * coprire l'infortunato
 
 ## Lo shock ##
+Lo shock non è uno stato emotivo. È uno stato grave, progressivo e mortale. Caduta della pressione arteriosa.
+Shock ipovolemico (diminuzione del volume dei liquidi)
+Da fare: rimuovere la causa scatenante se possibile
