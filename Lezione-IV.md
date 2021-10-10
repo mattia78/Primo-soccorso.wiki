@@ -16,8 +16,7 @@
    3. sonnolenza  
 
 I neuroni morti non si rigenerano: danno permanente. 
-Segni e sintomi: rinorragia, otorragia, anisocoria (asimmetria pupillare), vomito a getto
-Occhi contornati di nero, segni di Battle (livido dietro le orecchie)  
+Segni e sintomi: rinorragia, otorragia, anisocoria (asimmetria pupillare), vomito a getto, occhi contornati di nero, segni di Battle (livido dietro le orecchie)  
 In presenza di trauma cranico devo sospettare un trauma cervicale  
 Se cosciente mettere in posizione semi-seduta.  
 NON FARE: -muovere il corpo, muovere il soggetto, contrastare la fuoriuscita di sangue dal naso e dalle orecchie.  
