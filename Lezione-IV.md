@@ -14,6 +14,7 @@
    1. disturbi del comportamento
    2. disturbi dell'equilibrio
    3. sonnolenza  
+
 I neuroni morti non si rigenerano: danno permanente. 
 Segni e sintomi: rinorragia, otorragia, anisocoria (asimmetria pupillare), vomito a getto
 Occhi contornati di nero, segni di Battle (livido dietro le orecchie)  
