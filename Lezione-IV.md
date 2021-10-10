@@ -1,4 +1,4 @@
-## Traumi cranici: incidenti stradali, sul lavoro, sportivi
+# Traumi cranici: incidenti stradali, sul lavoro, sportivi
 2 tipi di lesioni: 
 1. **Involucro esterno**
    1. tumefazioni
