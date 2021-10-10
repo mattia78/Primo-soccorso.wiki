@@ -1,10 +1,10 @@
 ## Traumi cranici: incidenti stradali, sul lavoro, sportivi
 2 tipi di lesioni: 
-1. **involucro esterno**
+1. **Involucro esterno**
    1. tumefazioni
    2. ferite
    3. fratture
-2. **interno**  
+2. **Involucro interno**  
    1. dirette: fratture craniche esposte (tessuti perforati, lacerati, frammenti ossei sparsi)
    2. indirette: fratture chiuse (scuotimento del cervello)
 ## Lesioni da trauma cranico:
