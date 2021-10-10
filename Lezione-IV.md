@@ -13,7 +13,7 @@
 3. ematoma: raccolta di sangue all'interno della scatola cranica. Il peso del ristagno può schiacciare i neuroni. A distanza di minuti o anche giorni:  
    1. disturbi del comportamento
    2. disturbi dell'equilibrio
-   3. sonnolenza
+   3. sonnolenza  
 I neuroni morti non si rigenerano: danno permanente. 
 Segni e sintomi: rinorragia, otorragia, anisocoria (asimmetria pupillare), vomito a getto
 Occhi contornati di nero, segni di Battle (livido dietro le orecchie)  
