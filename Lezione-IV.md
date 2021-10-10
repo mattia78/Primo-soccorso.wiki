@@ -1,5 +1,5 @@
 ## Traumi cranici: incidenti stradali, sul lavoro, sportivi
-2 lesioni: 
+2 tipi di lesioni: 
 1. involucro esterno
    1. tumefazioni
    2. ferite
