@@ -84,7 +84,7 @@ All'interno delle ossa c'è il midollo osseo, soprattutto nelle ossa lunghe
 1. midollo rosso: produce globuli rossi, bianchi e piastrine
 2. midollo giallo: non più produttivo, ma fa volume  
 Alla nascita abbiamo molto midollo rosso, poi diminuisce e aumenta il midollo giallo  
-### Scheletro (208 ossa)
+## Scheletro (208 ossa)
 1. scheletro assile
 2. scheletro appendicolare  
 L'osso è un materiale vivo 
@@ -92,13 +92,26 @@ L'osso è un materiale vivo
 * irrorato da vasi sanguigni
 * riceve terminazioni nervose  
 **Fratture:** interruzioni della continuità di un osso  
-* Fratture chiuse
-* Fratture esposte  
+### Fratture chiuse
+### Fratture esposte  
 COSA NON FARE: non muovere l'arto, non cercare di ridurre le fratture
 COSA FARE: chiamare 118, posizione antishock, se si aggrava provvedere all'immobilizzazione dell'arto  
-**FRATTURE ESPOSTE**  
+### FRATTURE ESPOSTE  
 Non immobilizzare la frattura -non steccare -bagnare bene
 Articolazione: compressione, applicare un bendaggio o un tutore sulla parte lesa. RICE (Rest, Ice, Elevetion)  
-**LUSSAIZONE**  
+**LUSSAZIONE**  
 fuoriuscita di un capo articolare dalla sua sede anatomica.  
-Se riesco a muovere l'arto è una distorsione, se non riesco è una lussazione. Applicare il ghiaccio
+Se riesco a muovere l'arto è una distorsione, se non riesco è una lussazione.  
+COSA FARE: Applicare il ghiaccio -Armacollo  
+### Muscolatura (comprende anche cuore, intestino..)  
+**muscolo-scheletrica** (formata da striature dove arrivano le terminazioni nervose) 
+**muscolo viscerale** (non controllata dalla volontà)  
+**muscolo cardiaco (si contrae dove ci sono i dischi intercalari)  
+**CONTUSIONE MUSCOLARE**:  
+COSA FARE: -compressione -ghiaccio  
+**STRAPPO MUSCOLARE**: rottura di una o più fasce muscolari  
+COSA FARE: ghiaccio  
+**CRAMPO MUSCOLARE**: contratture dolorose involontarie.  
+Cause: muscolo allenato o non riscaldato.  
+COSA FARE: dare da bere acqua e sale
+Riassumendo: immobilizzare, ghiaccio, fasciare e steccare
